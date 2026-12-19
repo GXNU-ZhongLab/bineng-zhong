@@ -55,7 +55,8 @@ h1 span{font:500 .44em/1.1 'PingFang SC','Microsoft YaHei',sans-serif;letter-spa
 .authors{font-size:.94rem;color:var(--dim);line-height:1.5}
 .authors strong{color:var(--fg)}
 .code{padding-left:.45rem;font-weight:700}
-#profile,#research,#service{padding-top:3.65rem;scroll-margin-top:-3.3rem}
+#publications,#profile,#research,#service{padding-top:3.65rem;scroll-margin-top:-3.3rem}
+#publications .heading{margin-bottom:1rem}
 .textrow{display:grid;grid-template-columns:26% 1fr;gap:5%;padding:1.45rem 0;border-bottom:1px solid #e7edf5;color:var(--fg)}
 .textrow h3{color:var(--ink);padding-top:.1rem}
 details{padding:1.1rem 0 .3rem}
@@ -71,7 +72,7 @@ footer{margin-top:3.5rem;background:#f4f8fc;color:var(--dim)}
 .catalog{padding-top:2rem}
 .catalog h1{font-size:2.85rem;margin:.5rem 0 .8rem}
 .crumb{font-weight:700}
-.catalog p{color:var(--fg)}
+.catalog p,.fullcatalog p{color:var(--fg)}
 #filters{display:flex;gap:1rem;align-items:flex-end;margin:1.5rem 0 1rem;font-size:1rem;flex-wrap:wrap}
 #filters>label:first-child{min-width:15rem;flex:1}
 label{font-weight:700;color:var(--fg)}
@@ -112,7 +113,7 @@ h2{font-size:1.52rem}.heading{gap:.48rem;flex-wrap:wrap}.heading a{font-size:.94
 .grid{grid-template-columns:1fr;gap:1.75rem;padding-top:1.2rem}
 .media img{width:59%;max-width:13rem}.media b{font-size:1.03rem}
 .paper h3{font-size:1.15rem}.textrow{font-size:1.025rem}
-#profile,#research,#service{padding-top:2.6rem;scroll-margin-top:-2.45rem}
+#publications,#profile,#research,#service{padding-top:2.6rem;scroll-margin-top:-2.45rem}
 dl{grid-template-columns:1fr;gap:.2rem}dd+dt{margin-top:.6rem}
 #filters>label:first-child{flex-basis:100%;min-width:0}#filters>label:nth-child(2){flex:1}
 .catalog h1{font-size:2.15rem}.entry h3{font-size:1.11rem}
