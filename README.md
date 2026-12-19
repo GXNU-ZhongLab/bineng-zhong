@@ -14,8 +14,8 @@
 
 ## 日常维护
 
-- 在 `index.html` 中更新简介、六篇精选论文、研究、履历和学术服务。
-- 完整论文目录同时出现在 `index.html` 的 "All publications" 区域和独立页面 `publications.html` 中，修改论文条目时两处需同步。按年份复制相邻的 article 条目并替换题名、出处和链接。新增年份时，同步添加年份选项和对应的 section。检索结果数量自动统计。新增论文的作者顺序请按正式出版页面填写。
-- 在 `style.css` 中调整样式，`site.js` 负责移动端菜单与论文检索。
-- 更新简历时保留 `Bineng_Zhong_CV.pdf` 这一文件名，已分享的链接将保持有效。
-- `assets` 内包括原始照片、原创论文主题示意图、字体与字体许可。主题插图仅用于标识研究方向，与论文原图、实验数据无关。
+- 发布使用的 `index.html` 已与 `Bineng_Zhong_Offline.html` 对齐，是自包含单文件：样式、字体、照片、6 篇精选论文配图、CV 下载和脚本均内嵌在文件内，无需 `style.css`、`site.js` 或 `assets` 即可完整显示。
+- 在 `index.html` 中更新简介、精选论文（配图可点击放大）、研究、履历和学术服务；完整论文目录在首页底部的 `#bibliography` 区域（顶部 `Publications` 导航直达）。新增或修改论文时按年份复制相邻的 article 条目；新增年份时同步添加年份选项和对应的 section。检索结果数量自动统计。新增论文的作者顺序请按正式出版页面填写。
+- `publications.html` 现在自动跳转到 `index.html#bibliography`。
+- 更新简历时修改 `index.html` 内嵌的 `#downloadCV` 数据，同时保留 `Bineng_Zhong_CV.pdf` 这一文件名，已分享的链接将保持有效。
+- `assets` 内保留原始照片、主题示意图、字体与字体许可，供直接链接和旧版兼容使用。
